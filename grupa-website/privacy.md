@@ -23,6 +23,8 @@ Grupa is a shared app. Almost everything you do in it — tasks, messages, group
 
 **Technical information.** Our servers record ordinary request logs — IP address, timestamp, the endpoint called, and the app version and device type — for security, debugging, and abuse prevention. For each device you are signed in on, we also keep its device type and app version with that sign-in, so that sessions can be told apart and ended.
 
+**Push notifications.** If you allow notifications, we store a push token for each device, along with its platform (iOS or Android) and when it was registered and last seen, linked to your account. A push token is an identifier for one installation of the app on one device. You can turn message notifications off in Settings, which deletes that device's token from our servers, or in your device's own settings. Task reminders are scheduled on your device and do not use push tokens.
+
 ## What we do not do
 
 We do not sell your personal data. We do not share it with advertisers, we do not run ads in Grupa, and we do not use your messages or tasks to build an advertising profile. We add no analytics or advertising SDKs to Grupa, and we do not track you across other apps or websites.
@@ -31,7 +33,7 @@ One qualification, because it would otherwise make the sentence above untrue: si
 
 ## How we use it
 
-To run the service: authenticating you, showing your groups and tasks to the right people, delivering chat messages, and tracking what you have read so unread counts work. To keep the service secure and to investigate abuse: a message is checked against a short list of slurs and threats when it is sent and is refused if it matches, and a person reviews each report. To respond to you when you contact support. And to meet our legal obligations.
+To run the service: authenticating you, showing your groups and tasks to the right people, delivering chat messages, notifying you of new ones, and tracking what you have read so unread counts work. To keep the service secure and to investigate abuse: a message is checked against a short list of slurs and threats when it is sent and is refused if it matches, and a person reviews each report. To respond to you when you contact support. And to meet our legal obligations.
 
 If you are in the EEA or UK, our legal bases are: **performance of a contract** for everything needed to operate your account and deliver the app; **legitimate interests** for security, abuse prevention, and debugging; **consent** where we ask for it specifically; and **legal obligation** where a law requires us to keep or produce something.
 
@@ -55,13 +57,15 @@ If you use Apple to sign in, we receive your name and either your email address 
 
 **Google and Apple**, for identity, as described above.
 
+**Google and Apple, for notifications.** We send push notifications through Google's Firebase Cloud Messaging, which delivers them to iPhones through Apple's Push Notification service. For each notification they handle the device's push token, the text of the notification, and an internal identifier for the chat. That text is "New message in" followed by the name of the group, so **Google and Apple can see the name of your group**. They do not receive the message itself or who sent it. To make delivery work, Firebase's software in the app also collects an identifier for the app installation, Apple's device token, and the device model, language, time zone, operating system version, and app version. For the data it needs to deliver notifications, Google generally acts as our processor. It also uses some service data, which can include IP addresses and app identifiers, under [Google's privacy policy](https://policies.google.com/privacy), including to maintain and improve Firebase. We use only Firebase's messaging service, not Google Analytics for Firebase or its other products.
+
 **This website** loads fonts from Google Fonts, which means Google receives your IP address when you view a page. The app itself does not do this.
 
 We may also disclose data if we are legally required to — a court order, a lawful request from an authority — or where it is necessary to protect someone's safety or our legal rights. We will tell you when we are permitted to.
 
 ## International transfers
 
-Our servers are in the United States. If you use Grupa from the EEA or the UK, your data is transferred there. Where required, these transfers rely on the European Commission's Standard Contractual Clauses.
+Our servers are in the United States. If you use Grupa from the EEA or the UK, your data is transferred there. Where required, these transfers rely on the European Commission's Standard Contractual Clauses. Firebase Cloud Messaging is a global service, so Google may process notification data in any country where it or its agents have facilities.
 
 If you use Grupa from Canada, your data is also stored and processed in the United States by the providers named above. While it is there, it is subject to United States law, and United States courts, law enforcement, and national security authorities may be able to obtain access to it under that law. We remain accountable for your data under Canada's Personal Information Protection and Electronic Documents Act (PIPEDA) wherever it is processed, and we require our providers to protect it to a comparable standard by contract.
 
@@ -79,6 +83,7 @@ You can delete your account from inside the app, under Settings. We want to be e
 - All active sessions and refresh tokens, with the device details kept alongside them.
 - The links between your Grupa account and your Google or Apple account. Your Sign in with Apple token is revoked with Apple.
 - Your read-tracking data.
+- The push tokens we hold for your devices. Google keeps its own record of the app installation identifier under its own retention rules, and that record may remain after your account is deleted.
 - The copy of your name and email address held by our task service.
 - Your membership of every group you were in.
 - Your list of blocked users. A block that someone else placed on you stays, so that the messages you leave behind stay hidden from them.
