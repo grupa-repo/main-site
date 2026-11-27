@@ -13,19 +13,23 @@ play_store_url: "#"
 # pages — replace every "SET THIS" before publishing the site or submitting
 # the URLs to Google or App Store Connect.
 #
-# `address` is deliberately unset and no longer rendered on either page: Grupa
-# operates as a sole proprietorship, so the only address available would be a
-# home address. Revisit if Grupa incorporates, or if it starts sending
-# marketing email — CASL requires a mailing address in commercial messages.
-# A mailbox service or virtual office satisfies that without publishing a home.
+# `entity` is the operator named on both pages and in the footer. Grupa was
+# a sole proprietorship under Hyunbin Park until it incorporated in Ontario as
+# Grupa Inc. (November 2026); both documents were re-dated when the name moved.
+#
+# `address` is deliberately unset and not rendered on either page: the only
+# address available is a home address. Revisit if Grupa gets a separate office
+# or mailbox, or if it starts sending marketing email — CASL requires a mailing
+# address in commercial messages. A mailbox service or virtual office satisfies
+# that without publishing a home.
 legal:
-  entity: "Hyunbin Park"
+  entity: "Grupa Inc."
   jurisdiction: "Ontario, Canada"
   contact_email: "support@grupaapp.com"
   # Dated separately: the two documents change independently, and a shared
   # value makes one of them claim a revision it never had.
-  privacy_effective_date: "31 October 2026"
-  terms_effective_date: "16 August 2026"
+  privacy_effective_date: "27 November 2026"
+  terms_effective_date: "27 November 2026"
   backup_retention: "7 days"
   liability_cap: "US$100"
 
