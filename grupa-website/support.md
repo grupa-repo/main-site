@@ -61,5 +61,7 @@ Same address — [{{ site.legal.contact_email }}](mailto:{{ site.legal.contact_e
 
 ## Legal
 
+Grupa is operated by {{ site.legal.entity }}{% if site.legal.address %}, {{ site.legal.address }}{% endif %}.
+
 - [Privacy Policy]({{ '/privacy/' | relative_url }})
 - [Terms of Service]({{ '/terms/' | relative_url }})

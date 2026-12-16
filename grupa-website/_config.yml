@@ -17,13 +17,15 @@ play_store_url: "#"
 # a sole proprietorship under Hyunbin Park until it incorporated in Ontario as
 # Grupa Inc. (November 2026); both documents were re-dated when the name moved.
 #
-# `address` is deliberately unset and not rendered on either page: the only
-# address available is a home address. Revisit if Grupa gets a separate office
-# or mailbox, or if it starts sending marketing email — CASL requires a mailing
-# address in commercial messages. A mailbox service or virtual office satisfies
-# that without publishing a home.
+# `address` is the registered office, a home address. It is rendered on
+# /support/ only (not on /privacy/ or /terms/), added December 2026 so D&B
+# could match Grupa Inc. to an outside listing for its D-U-N-S number. The
+# tradeoff was publishing a home address against the D-U-N-S request failing
+# again. Replace it with a mailbox service or virtual office if Grupa gets one;
+# that also covers CASL's mailing-address rule if marketing email ever starts.
 legal:
   entity: "Grupa Inc."
+  address: "402-164 Wissler Rd, Waterloo, ON N2K 2T8, Canada"
   jurisdiction: "Ontario, Canada"
   contact_email: "support@grupaapp.com"
   # Dated separately: the two documents change independently, and a shared
