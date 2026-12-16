@@ -50,8 +50,8 @@
         <div>
           <div class="footer-col-title">Product</div>
           <ul class="footer-links">
-            <li><a href="#features">Features</a></li>
-            <li><a href="#download">Download</a></li>
+            <li><a href="{{ '/' | relative_url }}#features">Features</a></li>
+            <li><a href="{{ '/' | relative_url }}#download">Download</a></li>
           </ul>
         </div>
 
@@ -74,7 +74,7 @@
       </div>
 
       <div class="footer-bottom">
-        <span class="footer-copy">&copy; {{ 'now' | date: '%Y' }} {{ site.legal.entity }}{% assign entity_end = site.legal.entity | slice: -1 %}{% unless entity_end == "." %}.{% endunless %} All rights reserved.</span>
+        <span class="footer-copy">&copy; {{ 'now' | date: '%Y' }} {{ site.legal.entity }}{% assign entity_end = site.legal.entity | slice: -1 %}{% unless entity_end == "." %}.{% endunless %} All rights reserved. Waterloo, Ontario, Canada.</span>
         <div class="footer-badges">
           <span class="footer-badge">
             <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>

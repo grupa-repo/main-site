@@ -17,9 +17,9 @@ We believe your social life shouldn't require a content strategy. Real connectio
 
 Grupa is built around that truth. We don't have a public feed. We don't have followers. We don't sell ads. We don't let an algorithm decide what you see or who you're close to. Your groups stay private, your data is encrypted in transit and at rest, and we don't sell it or hand it to advertisers. (We're not end-to-end encrypted — our [privacy policy]({{ '/privacy/' | relative_url }}) explains exactly what that means.)
 
-## The team
+## The company
 
-Grupa is an independent project, started and built by Hyunbin Park in 2025. It's small on purpose — every decision goes through the same question: does this actually save someone time and bring them closer to their people?
+Grupa is made by {{ site.legal.entity }}, a company incorporated in Ontario, Canada in November 2026 and based in Waterloo. Hyunbin Park started Grupa as an independent project in 2025 and still builds it. The company is small on purpose — every decision goes through the same question: does this actually save someone time and bring them closer to their people?
 
 The conviction behind it is that the next era of social technology will be smaller, more intentional, and more human.
 
@@ -27,5 +27,4 @@ The conviction behind it is that the next era of social technology will be small
 
 We'd love to hear from you.
 
-- **General inquiries:** [hproject7303@gmail.com](mailto:hproject7303@gmail.com)
-- **Support:** [hproject7303@gmail.com](mailto:hproject7303@gmail.com)
+Email [{{ site.legal.contact_email }}](mailto:{{ site.legal.contact_email }}) for support, feedback, or anything else. The [support page]({{ '/support/' | relative_url }}) has answers to common questions and our mailing address.
