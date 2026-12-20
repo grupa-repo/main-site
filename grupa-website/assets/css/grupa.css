@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap');
 
 /* ─── Reset & Base ─────────────────────────────────────────────────── */
 *, *::before, *::after {
@@ -116,7 +116,7 @@ img {
 .nav-logo {
   font-family: var(--font-display);
   font-size: 1.5rem;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--white);
   letter-spacing: -0.02em;
   display: flex;
@@ -124,7 +124,7 @@ img {
   gap: 0.5rem;
 }
 
-.nav-logo span {
+.nav-logo .logo-word span {
   color: var(--gold);
 }
 
@@ -216,7 +216,7 @@ img {
 .hero-headline {
   font-family: var(--font-display);
   font-size: clamp(3rem, 6vw, 5.5rem);
-  font-weight: 800;
+  font-weight: 700;
   line-height: 1.0;
   letter-spacing: -0.03em;
   color: var(--white);
@@ -342,7 +342,7 @@ img {
 .stat-number {
   font-family: var(--font-display);
   font-size: 1.8rem;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--white);
   letter-spacing: -0.02em;
 }
@@ -728,7 +728,7 @@ img {
 .section-title {
   font-family: var(--font-display);
   font-size: clamp(2rem, 4vw, 3.2rem);
-  font-weight: 800;
+  font-weight: 700;
   color: var(--white);
   letter-spacing: -0.025em;
   line-height: 1.1;
@@ -1244,7 +1244,7 @@ img {
 .highlight-num {
   font-family: var(--font-display);
   font-size: 2rem;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--gold);
   letter-spacing: -0.03em;
   margin-bottom: 0.25rem;
@@ -1272,13 +1272,13 @@ img {
 .footer-brand-logo {
   font-family: var(--font-display);
   font-size: 1.4rem;
-  font-weight: 800;
+  font-weight: 700;
   color: var(--white);
   letter-spacing: -0.02em;
   margin-bottom: 0.85rem;
 }
 
-.footer-brand-logo span {
+.footer-brand-logo .logo-word span {
   color: var(--gold);
 }
 
